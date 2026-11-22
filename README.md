@@ -20,7 +20,7 @@ I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my caree
   - Serverless To-Do Web App (S3, API Gateway, Lambda, DynamoDB)
   - Serverless Image Upload & Gallery App (S3, API Gateway, Lambda, DynamoDB, presigned URLs)
 - Collapsible, animated "How it works" architecture diagrams for both serverless apps: a request flows step by step through the services, and each step can be selected to jump to it
-- AWS course certificate (PrepInsta) with image preview, PDF view, and download
+- Two course certificates (AWS from PrepInsta, Introduction to Cloud from IBM) with image preview, PDF view, and download
 - Experience and education timeline
 - Custom 404 page (`error.html`)
 - Accessibility basics: skip link, semantic HTML, `aria` labels, visible focus states, keyboard-operable steps, and reduced-motion support (animations switch off for visitors who prefer reduced motion)
@@ -29,14 +29,14 @@ I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my caree
 
 | Area | Services |
 | --- | --- |
-| Compute & scaling | EC2, Lambda, API Gateway, Auto Scaling |
+| Compute & scaling | EC2, Lambda, Elastic Beanstalk, API Gateway, Auto Scaling |
 | Storage | Amazon EBS, Amazon S3 |
 | Networking & DNS | Amazon VPC, Route 53 |
 | Web hosting | Amazon S3, Amazon CloudFront |
 | Databases | Amazon RDS, Amazon DynamoDB |
 | Identity & access | AWS IAM |
-| Load balancing | Application Load Balancer |
-| Monitoring | Amazon CloudWatch |
+| Load balancing | Elastic Load Balancer |
+| Monitoring & auditing | Amazon CloudWatch, AWS CloudTrail |
 | Version control | Git, GitHub |
 | CI/CD | AWS CodePipeline, CodeCommit, CodeBuild, CodeDeploy |
 
@@ -68,7 +68,9 @@ All three projects are served over HTTPS through Amazon CloudFront, with private
 ├── buildspec.yml                        # CodeBuild: sync to S3 + CloudFront invalidation
 ├── script.js                            # Skills filter, motion effects, architecture panels
 ├── certificate.png                      # Certificate preview image
-├── certificate_AWS_Machani_Deviprasad.pdf  # Certificate PDF
+├── certificate_AWS_Machani_Deviprasad.pdf  # PrepInsta certificate PDF
+├── certificate_ibm.png                  # IBM certificate preview image
+├── certificate_IBM_Introduction_to_Cloud.pdf  # IBM certificate PDF
 └── README.md
 ```
 
@@ -101,12 +103,14 @@ Deployments are automated with **AWS CodeBuild** connected to this **GitHub** re
 
 ## Certificate
 
-**AWS Certificate of Graduation**, PrepInsta Technologies Pvt. Ltd., issued 13 October 2026.
+- **AWS Certificate of Graduation**, PrepInsta Technologies Pvt. Ltd., issued 13 October 2026.
+- **Introduction to Cloud (CC0101EN)**, IBM via Cognitive Class, issued 21 November 2026.
 
 ## Contact
 
 - Email: [machanideviprasad250@gmail.com](mailto:machanideviprasad250@gmail.com)
-- LinkedIn: [Machani Deviprasad](https://www.linkedin.com/in/machani-deviprasad-8a4304286)
+- LinkedIn: [Machani Deviprasad](https://www.linkedin.com/in/machani-deviprasad-cloud)
+- GitHub: [Deviprasad-cloud](https://github.com/Deviprasad-cloud)
 - Location: Kurnool, India
 
 ---
