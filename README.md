@@ -36,7 +36,7 @@ I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my caree
 | Databases | Amazon RDS, Amazon DynamoDB |
 | Identity & access | AWS IAM |
 | Load balancing | Elastic Load Balancer |
-| Monitoring & auditing | Amazon CloudWatch, AWS CloudTrail |
+| Monitoring | Amazon CloudWatch |
 | Version control | Git, GitHub |
 | CI/CD | AWS CodePipeline, CodeCommit, CodeBuild, CodeDeploy |
 
