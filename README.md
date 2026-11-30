@@ -29,14 +29,14 @@ I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my caree
 
 | Area | Services |
 | --- | --- |
-| Compute & scaling | EC2, Lambda, Elastic Beanstalk, API Gateway, Auto Scaling |
+| Compute & scaling | EC2, Linux, Lambda, Elastic Beanstalk, API Gateway, Auto Scaling |
 | Storage | Amazon EBS, Amazon S3 |
 | Networking & DNS | Amazon VPC, Route 53 |
 | Web hosting | Amazon S3, Amazon CloudFront |
 | Databases | Amazon RDS, Amazon DynamoDB |
 | Identity & access | AWS IAM |
 | Load balancing | Elastic Load Balancer |
-| Monitoring & auditing | Amazon CloudWatch, AWS CloudTrail |
+| Monitoring | Amazon CloudWatch |
 | Version control | Git, GitHub |
 | CI/CD | AWS CodePipeline, CodeCommit, CodeBuild, CodeDeploy |
 
