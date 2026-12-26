@@ -19,7 +19,7 @@ I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my caree
   - Portfolio website hosted with Amazon S3 and Amazon CloudFront
   - Serverless To-Do Web App (S3, API Gateway, Lambda, DynamoDB)
   - Serverless Image Upload & Gallery App (S3, API Gateway, Lambda, DynamoDB, presigned URLs)
-- Collapsible, animated "How it works" architecture diagrams for both serverless apps: a request flows step by step through the services, and each step can be selected to jump to it
+- Collapsible, animated "How it works" architecture diagrams for the portfolio's hosting and deployment pipeline and for both serverless apps: a request or update flows step by step through the services, and each step can be selected to jump to it
 - Two course certificates (AWS from PrepInsta, Introduction to Cloud from IBM) with image preview, PDF view, and download
 - Experience and education timeline
 - Custom 404 page (`error.html`)

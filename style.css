@@ -95,3 +95,9 @@ button.text-link{background:none;border:0;border-bottom:1px solid var(--line);co
 #architecture-image .e{marker-end:url(#ah2)}#architecture-image .e.on{marker-end:url(#aho2)}
 @media(max-width:1000px){#architecture-image .arch-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){#architecture-image .arch-steps{grid-template-columns:1fr}}
+
+#architecture-hosting .arch-steps{grid-template-columns:repeat(5,minmax(0,1fr))}
+#architecture-hosting .e{marker-end:url(#ah3)}
+#architecture-hosting .e.on{marker-end:url(#aho3)}
+@media(max-width:1000px){#architecture-hosting .arch-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){#architecture-hosting .arch-steps{grid-template-columns:1fr}}
