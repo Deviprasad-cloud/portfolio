@@ -8,7 +8,7 @@ A personal portfolio website for an aspiring **AWS Cloud Engineer**, built with 
 
 ## About
 
-I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my career in cloud. This portfolio shows my AWS skills, three hands-on AWS projects, my course certificate, and my work experience. I'm looking for entry-level roles in **Cloud Engineering, AWS Support, or Cloud Operations**.
+I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my career in cloud. This portfolio shows my AWS skills, three hands-on AWS projects, my internship certificate, and my work experience. I'm looking for entry-level roles in **Cloud Engineering, AWS Support, or Cloud Operations**.
 
 ## Features
 
@@ -20,7 +20,7 @@ I'm a BCA graduate (2022–2026) from Kurnool, Andhra Pradesh, starting my caree
   - Serverless To-Do Web App (S3, API Gateway, Lambda, DynamoDB)
   - Serverless Image Upload & Gallery App (S3, API Gateway, Lambda, DynamoDB, presigned URLs)
 - Collapsible, animated "How it works" architecture diagrams for the portfolio's hosting and deployment pipeline and for both serverless apps: a request or update flows step by step through the services, and each step can be selected to jump to it
-- Two course certificates (AWS from PrepInsta, Introduction to Cloud from IBM) with image preview, PDF view, and download
+- Internship certificate (Codomax Digital Solutions, AWS Cloud & DevOps) with image preview, view, and download
 - Experience and education timeline
 - Custom 404 page (`error.html`)
 - Accessibility basics: skip link, semantic HTML, `aria` labels, visible focus states, keyboard-operable steps, and reduced-motion support (animations switch off for visitors who prefer reduced motion)
@@ -67,10 +67,7 @@ All three projects are served over HTTPS through Amazon CloudFront, with private
 ├── style.css                            # All styles, including the motion layer
 ├── buildspec.yml                        # CodeBuild: sync to S3 + CloudFront invalidation
 ├── script.js                            # Skills filter, motion effects, architecture panels
-├── certificate.png                      # Certificate preview image
-├── certificate_AWS_Machani_Deviprasad.pdf  # PrepInsta certificate PDF
-├── certificate_ibm.png                  # IBM certificate preview image
-├── certificate_IBM_Introduction_to_Cloud.pdf  # IBM certificate PDF
+├── certificate_codomax_internship.jpg   # Internship certificate image
 └── README.md
 ```
 
@@ -92,7 +89,7 @@ python -m http.server 8000
 
 ## Deployment (Amazon S3 + CloudFront)
 
-1. Create an S3 bucket and upload the project files (`index.html`, `error.html`, `style.css`, `script.js`, `certificate.png`, and the certificate PDF). Keep the bucket private.
+1. Create an S3 bucket and upload the project files (`index.html`, `error.html`, `style.css`, `script.js`, and `certificate_codomax_internship.jpg`). Keep the bucket private.
 2. Create a CloudFront distribution with the bucket as the origin and use Origin Access Control (OAC) so only CloudFront can read it.
 3. Set the default root object to `index.html` and add a custom error response that serves `error.html`.
 4. Deploy. CloudFront gives you an HTTPS URL like the one above. After updating files, upload them to the bucket and create a CloudFront invalidation to refresh the cache.
@@ -103,8 +100,7 @@ Deployments are automated with **AWS CodeBuild** connected to this **GitHub** re
 
 ## Certificate
 
-- **AWS Certificate of Graduation**, PrepInsta Technologies Pvt. Ltd., issued 13 October 2026.
-- **Introduction to Cloud (CC0101EN)**, IBM via Cognitive Class, issued 21 November 2026.
+**AWS Cloud & DevOps Internship (1 month)**, Codomax Digital Solutions, 2 December to 31 December 2026, issued 31 December 2026 (Certificate ID CDM/CERT/233936).
 
 ## Contact
 
